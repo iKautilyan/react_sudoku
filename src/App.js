@@ -115,25 +115,22 @@ function App() {
   };
 
   return (
-    <div className="terminal">
-      <pre className="grid">{printGrid()}</pre>
-      <div className="messages">
-        {messages.map((m, i) => (
-          <div key={i} style={{ color: m.color }}>
-            {m.text}
-          </div>
-        ))}
+    <div className="container">
+      <h1>Sudoku Terminal</h1>
+      <div className="grid">
+        {puzzle.map((row, i) =>
+          row.map((cell, j) => (
+            <div
+              key={`${i}-${j}`}
+              className={`cell ${fixedCells[i][j] ? 'fixed' : 'user'}`}
+            >
+              {cell !== 0 ? cell : ''}
+            </div>
+          ))
+        )}
       </div>
-      <form onSubmit={handleSubmit}>
-        <span style={{ color: "lime" }}>{"> "}</span>
-        <input
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          className="terminal-input"
-          autoFocus
-        />
-      </form>
     </div>
+
   );
 }
 
