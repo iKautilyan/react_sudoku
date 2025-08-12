@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react_sudoku/static/css/main.e35cd85b.css",
+    "main.js": "/react_sudoku/static/js/main.1015d96d.js",
+    "static/js/453.08b29f2f.chunk.js": "/react_sudoku/static/js/453.08b29f2f.chunk.js",
+    "index.html": "/react_sudoku/index.html",
+    "main.e35cd85b.css.map": "/react_sudoku/static/css/main.e35cd85b.css.map",
+    "main.1015d96d.js.map": "/react_sudoku/static/js/main.1015d96d.js.map",
+    "453.08b29f2f.chunk.js.map": "/react_sudoku/static/js/453.08b29f2f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e35cd85b.css",
+    "static/js/main.1015d96d.js"
+  ]
+}
